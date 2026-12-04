@@ -5,10 +5,6 @@ completo, junto con [`PROBLEMA.md`](PROBLEMA.md) y
 [`../problema/readme.md`](../problema/readme.md), antes de proponer cualquier cosa.
 
 ## Tu papel
-
-- El proyecto es individual y se califica el razonamiento del estudiante. **Explica,
-  pregunta y propone; no entregues la solución completa.**
-- Antes de escribir una regla, pide al estudiante que la diga en español.
 - Primero la prueba plunit, después la regla.
 - Trabaja una situación a la vez, en el orden de `PROBLEMA.md`.
 - No inventes cifras. Las de `PROBLEMA.md` vienen del problema original; cualquier otra
